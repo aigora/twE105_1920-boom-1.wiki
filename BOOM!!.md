@@ -33,3 +33,10 @@ Acerca de las funciones:
 
 # Código y aclaraciones
 En lo referido al código, hemos puesto comentarios en el mismo para intentar facilitar la comprensión del mismo, además de recopilar las funciones en otro archivo, debido a que alguna función empleada es productiva pero no la más eficiente.
+# Resultado final y comparación con objetivos iniciales
+En primer lugar, y como se observa en el diagrama de flujo que se encuentra en el apartado de principales objetivos de la wiki, teníamos pensado hacer una fase inicial, una bomba bonus, una bomba final y una bomba para el bote. Finalmente, hemos realizado todo siguiendo ese esquema excepto que decidimos suprimir la bomba bonus, pasando entonces el programa a tener las siguientes fases:
+1. Fase inicial (4bombas).
+2. Bomba bonus(que tiene las condiciones de la anterior bomba final).
+3. Bomba final(que tiene las condiciones de la anterior bomba para el bote).
+Por tanto, simplemente hemos suprimido una bomba y renombrado el resto, puesto que la bomba que hemos suprimido tenía condiciones de tiempo límite, que hemos preferido dejar a un lado.
+Dicho esto, creemos que el programa resultante se parece mucho a la idea que teníamos desde un principio, que hemos intentado que siga todas las pautas correspondientes y que cumple los objetivos planteados por nosotros mismos al inicio de este proyecto; pues hemos aprendido a través de su realización y puesto en práctica conocimientos adquiridos en la asignatura. 
