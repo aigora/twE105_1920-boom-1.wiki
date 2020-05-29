@@ -37,7 +37,6 @@ Acerca de las funciones:
 4. int PyRfinal ():escoge del fichero asociado 10 preguntas al azar y desordena las respuestas para las bombas final. Pide al usuario a través de scanf una respuesta, que posteriormente verifica. Si se produce un acierto entrega un 1 a través de la varibale s (asignamos a s el valor de 1). Sino asignamos a s el valor de 2.
 5. int acumulador (): a través de un if else verifica el valor de la variable 's'. Acierto conlleva dinero=dinero+var , siendo var los valores explicados en el modo individual. Fallo conlleva dinero=dinero, es decir, te quedes como estabas.
 6. int acumuladorBB ():a través de un if else verifica el valor de la variable 's'. Acierto conlleva dinero=dinero+200. Fallo conlleva dinero=dinero-100.
-7. int acumuladorBote():
 
 # Código y aclaraciones
 En lo referido al código, hemos puesto comentarios en el mismo para intentar facilitar la comprensión del mismo, además de recopilar las funciones en otro archivo, debido a que alguna función empleada es productiva pero no la más eficiente.
