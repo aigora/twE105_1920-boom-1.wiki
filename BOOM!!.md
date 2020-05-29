@@ -46,5 +46,7 @@ En primer lugar, y como se observa en el diagrama de flujo que se encuentra en e
 1. Fase inicial (4bombas).
 2. Bomba bonus(que tiene las condiciones de la anterior bomba final).
 3. Bomba final(que tiene las condiciones de la anterior bomba para el bote).
+***
+
 Por tanto, simplemente hemos suprimido una bomba y renombrado el resto, puesto que la bomba que hemos suprimido tenía condiciones de tiempo límite, que hemos preferido dejar a un lado.
 Dicho esto, creemos que el programa resultante se parece mucho a la idea que teníamos desde un principio, que hemos intentado que siga todas las pautas correspondientes y que cumple los objetivos planteados por nosotros mismos al inicio de este proyecto; pues hemos aprendido a través de su realización y puesto en práctica conocimientos adquiridos en la asignatura. 
