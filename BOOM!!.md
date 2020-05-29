@@ -6,7 +6,7 @@ Te enfrentarás a un gran reto con numerosas fases de preguntas a las que tendr�
 Acertar el mayor número de preguntas posibles para acumular una buena cantidad de dinero!
 Al final del juego podrás jugar la fase final donde optas a ganar 100.000 euros!
 ## ¿Cómo se juega? (Guía de utilización del programa)
-/Puede ayudar a entender el programa el siguiente enlace
+/Puede ayudar a entender el programa el siguiente enlace [Diagrama de flujo](https://github.com/aigora/twE105_1920-boom-1/blob/master/DIAGRAMA%20DE%20FLUJO%20BOOM.pdf) /
 ### Modo individual
 Primero recopilaremos tus datos para que puedas revisar tu partida una vez acabada.
 Luego, comenzará la aventura con la fase inicial. Serán 4 preguntas donde, si aciertas, irás acumulando dinero. 300,400,500 y 600 euros son los que obtendrás si contestas corretamente a la bomba 1, bomba 2, bomba 3 y bomba 4; respectivamente.
